@@ -1,0 +1,19 @@
+/* src/components/Footer.css */
+.footer {
+  background-color: #004080;
+  color: white;
+  padding: 20px;
+  text-align: center;margin-top: 2;
+
+
+}
+
+.footer-logo-img {
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  font-size: 14px;
+}
